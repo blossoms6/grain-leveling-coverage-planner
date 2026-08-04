@@ -1,0 +1,9 @@
+{
+  "coverage_ratio": 1.0,
+  "roughness_before_m": 0.14561100333715643,
+  "roughness_after_m": 0.06121897632117572,
+  "roughness_reduction": 0.5795717705520809,
+  "path_length_m": 71.0,
+  "mean_speed_mps": 0.27739375200285243,
+  "max_blade_pitch_deg": 18.0
+}
